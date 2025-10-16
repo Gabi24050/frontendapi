@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+body{
+    background-color: #191970;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Shadows Into Light", cursive;
+    font-size: 14px;
+    background: url("https://wallpapercave.com/wp/wp6737033.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+header{
+    background: linear-gradient(to bottom, #0D7A40, #228B22);
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.personajes1{   
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    font-size: px;
+    gap: 20px;
+   
+}
+
+.product-card{
+    background: linear-gradient(to bottom, #0D7A40, #228B22);
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);;
+    padding: 10px;
+    width: 600px;
+    height: 150px;
+    text-align: center;
+    transition: transform 0.3s ease;   
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px; 
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-image img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+.h2{
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+
+footer {
+    background: linear-gradient(to bottom, #0D7A40, #228B22);
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+    font-size: 20px;
+}
